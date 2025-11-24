@@ -1,0 +1,589 @@
+/* Custom CSS for Nexus Financial Landing Page */
+
+:root {
+    --trust-navy: #0F1C2D;
+    --light-gray: #E0E0E0;
+    --growth-green: #00C853;
+    --confident-gold: #FFD700;
+    --white: #FFFFFF;
+    --dark-gray: #666666;
+    --border-gray: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--trust-navy);
+    color: var(--light-gray);
+    line-height: 1.6;
+}
+
+/* Trust Bar */
+.trust-bar {
+    background-color: var(--border-gray);
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.trust-badge {
+    color: var(--light-gray);
+    margin: 0 10px;
+}
+
+.trust-separator {
+    color: var(--growth-green);
+    font-weight: bold;
+}
+
+/* Header */
+.header {
+    background-color: var(--trust-navy);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-gray);
+}
+
+.navbar-brand .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.navbar-nav .nav-link {
+    color: var(--light-gray) !important;
+    font-weight: 500;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--growth-green) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--light-gray);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28224, 224, 224, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--trust-navy) 0%, #1a2a3a 100%);
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--light-gray);
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.cta-button {
+    background-color: var(--growth-green);
+    border: none;
+    color: var(--trust-navy);
+    font-weight: 600;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #00B04A;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 200, 83, 0.3);
+}
+
+/* Dashboard Mockup */
+.dashboard-mockup {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    color: var(--trust-navy);
+}
+
+.mockup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.mockup-header h4 {
+    color: var(--trust-navy);
+    font-weight: 600;
+    margin: 0;
+}
+
+.performance-badge {
+    background-color: var(--growth-green);
+    color: var(--white);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.mockup-chart {
+    margin: 20px 0;
+    height: 200px;
+}
+
+.mockup-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--dark-gray);
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--trust-navy);
+}
+
+.positive {
+    color: var(--growth-green) !important;
+}
+
+/* Section Styling */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: var(--light-gray);
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Portfolio Simulator */
+.simulator-section {
+    padding: 80px 0;
+    background-color: #1a2a3a;
+}
+
+.simulator-controls {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    color: var(--trust-navy);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--trust-navy);
+}
+
+.form-control, .form-select {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--growth-green);
+    box-shadow: 0 0 0 0.2rem rgba(0, 200, 83, 0.25);
+}
+
+.input-group-text {
+    background-color: var(--growth-green);
+    color: var(--white);
+    border: 2px solid var(--growth-green);
+    font-weight: 600;
+}
+
+.simulator-chart {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    color: var(--trust-navy);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.simulator-results {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.result-label {
+    font-weight: 500;
+    color: var(--dark-gray);
+}
+
+.result-value {
+    font-weight: 600;
+    color: var(--growth-green);
+    font-size: 1.1rem;
+}
+
+.disclaimer {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: rgba(255, 215, 0, 0.1);
+    border-left: 4px solid var(--confident-gold);
+    border-radius: 0 8px 8px 0;
+}
+
+.disclaimer p {
+    margin: 0;
+    color: var(--light-gray);
+    font-size: 0.9rem;
+}
+
+/* How It Works */
+.how-it-works {
+    padding: 80px 0;
+    background-color: var(--trust-navy);
+}
+
+.step-card {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #1a2a3a;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background-color: var(--growth-green);
+    color: var(--trust-navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 20px;
+}
+
+.step-card h4 {
+    color: var(--white);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.step-card p {
+    color: var(--light-gray);
+    font-size: 1rem;
+}
+
+/* Fee Transparency */
+.fee-transparency {
+    padding: 80px 0;
+    background-color: #1a2a3a;
+}
+
+.fee-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 40px;
+    color: var(--trust-navy);
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.fee-header h4 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--growth-green);
+    margin-bottom: 10px;
+}
+
+.fee-subtitle {
+    font-size: 1.1rem;
+    color: var(--dark-gray);
+    margin-bottom: 30px;
+}
+
+.fee-details {
+    margin: 30px 0;
+}
+
+.fee-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.fee-item:last-child {
+    border-bottom: none;
+}
+
+.fee-label {
+    font-weight: 500;
+    color: var(--trust-navy);
+}
+
+.fee-value {
+    font-weight: 600;
+    color: var(--growth-green);
+}
+
+.fee-note {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.fee-note p {
+    margin: 0;
+    color: var(--dark-gray);
+    font-weight: 500;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 80px 0;
+    background-color: var(--trust-navy);
+}
+
+.testimonial-card {
+    background-color: #1a2a3a;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    height: 100%;
+}
+
+.testimonial-content {
+    margin-bottom: 25px;
+}
+
+.testimonial-content p {
+    font-size: 1.1rem;
+    color: var(--light-gray);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+}
+
+.author-info h5 {
+    color: var(--white);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.author-info span {
+    color: var(--growth-green);
+    font-size: 0.9rem;
+}
+
+/* Footer */
+.footer {
+    background-color: #0a1420;
+    padding: 60px 0 20px;
+    border-top: 1px solid var(--border-gray);
+}
+
+.footer h5, .footer h6 {
+    color: var(--white);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer p {
+    color: var(--light-gray);
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--light-gray);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--growth-green);
+}
+
+.footer-divider {
+    border-color: var(--border-gray);
+    margin: 40px 0 20px;
+}
+
+.footer-bottom {
+    color: var(--dark-gray);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.rivertheme-link {
+    color: var(--growth-green);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background-color: rgba(0, 200, 83, 0.1);
+}
+
+.rivertheme-link:hover {
+    color: var(--white);
+    background-color: var(--growth-green);
+    text-decoration: none;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 200, 83, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .dashboard-mockup {
+        margin-top: 40px;
+    }
+    
+    .simulator-chart {
+        height: 300px;
+        margin-top: 30px;
+    }
+    
+    .step-card {
+        margin-bottom: 20px;
+    }
+    
+    .fee-card {
+        padding: 30px 20px;
+    }
+    
+    .fee-header h4 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .simulator-section,
+    .how-it-works,
+    .fee-transparency,
+    .testimonials {
+        padding: 60px 0;
+    }
+    
+    .simulator-controls,
+    .simulator-chart {
+        padding: 20px;
+    }
+    
+    .testimonial-card {
+        padding: 20px;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Button hover effects */
+.btn-outline-primary {
+    border-color: var(--growth-green);
+    color: var(--growth-green);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--growth-green);
+    border-color: var(--growth-green);
+    color: var(--trust-navy);
+}
